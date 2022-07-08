@@ -35,13 +35,13 @@ Libraries provide functionality that is shared across code bases. This helps to 
 Application Libraries provide standard UI components, data models, service integrations, and utilities that are used across Rokwire client [applications](#applications).
 
 Visit the links below to learn more about each of the application libraries:
-* [Rokwire Flutter Plugin](https://github.com/rokwire/app-flutter-plugin/wiki)
+* [Rokwire Flutter Plugin](https://github.com/rokwire/app-flutter-plugin/wiki) - Standard UI components and services for Rokwire apps
 
 ### Service Libraries
 Service Libraries provide standard integrations, data models, and utilities that are used across Rokwire [services](#services).
 
 Visit the links below to learn more about each of the service libraries:
-* [Core Auth Library](https://github.com/rokwire/core-auth-library-go)
-* [Logging Library](https://github.com/rokwire/logging-library-go)
+* [Core Auth Library](https://github.com/rokwire/core-auth-library-go) - Library for the validation of [Core Building Block](https://github.com/rokwire/core-building-block/wiki) auth tokens
+* [Logging Library](https://github.com/rokwire/logging-library-go) - Library for standard logging and error handling
 
 
