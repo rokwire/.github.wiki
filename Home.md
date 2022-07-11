@@ -41,7 +41,7 @@ Visit the links below to learn more about each of the application libraries:
 Service Libraries provide standard integrations, data models, and utilities that are used across Rokwire [services](#services).
 
 Visit the links below to learn more about each of the service libraries:
-* [Core Auth Library](https://github.com/rokwire/core-auth-library-go) - Library for the validation of [Core Building Block](https://github.com/rokwire/core-building-block/wiki) auth tokens
+* [Core Auth Library](https://github.com/rokwire/core-auth-library-go) - Library for request authorization using the [Core Building Block](https://github.com/rokwire/core-building-block/wiki) services
 * [Logging Library](https://github.com/rokwire/logging-library-go) - Library for standard logging and error handling
 
 
