@@ -15,7 +15,7 @@ The Rokwire platform is composed of both internally maintained [Building Blocks]
 The Building Blocks are the services which enable the fundamental features of the Rokwire platform. They are all first-party services developed and maintained within the Rokwire open-source. They are primarily written in [Go](https://go.dev/), however some are written in [Python](https://www.python.org/) as well.
 
 Visit the links below to learn more about each of the Building Blocks:
-* [Core Building Block](https://github.com/rokwire/core-building-block/wiki) - The central service responsible for managing the core data elements of the Rokwire ecosystem. These elements include users, authentication, authorization, applications, organizations, and client configurations
+* [Core Building Block](https://github.com/rokwire/core-building-block/wiki) - The central service responsible for managing the core data elements of the Rokwire ecosystem including users, authentication, authorization, applications, organizations, and client configurations
 * [Groups Building Block](https://github.com/rokwire/groups-building-block/wiki) - Allows users to create groups with each other and interact through forum posts, events, and polls
 * [Notifications Building Block](https://github.com/rokwire/notifications-building-block/wiki) - Manages user notifications delivered through push notifications, emails, and in-app inboxes
 * [Polls Building Block](https://github.com/rokwire/polls-building-block/wiki) - Allows users to create polls for other users to vote on
