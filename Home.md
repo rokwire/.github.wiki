@@ -15,7 +15,7 @@ Below are the tutorials for the languages and tools that you will need to set up
   * OpenAPI 3 Spec: https://swagger.io/specification/
 	
 ### Workflows/Conventions
-TO understand the process of contributing, check out the following documentation.
+T0 understand the process of contributing to Rokwire, check out the following documentation.
 * [CONTRIBUTING](https://github.com/rokwire/core-building-block/blob/develop/CONTRIBUTING.md)
 * [CONVENTIONS](https://github.com/rokwire/core-building-block/blob/develop/CONVENTIONS.md)
 * [CODE_OF_CONDUCT](https://github.com/rokwire/core-building-block/blob/develop/CODE_OF_CONDUCT.md)
