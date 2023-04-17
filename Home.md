@@ -1,6 +1,26 @@
 # Welcome to the Rokwire wiki!
 Rokwire is a mobile-first ecosystem composed of [applications](#applications), [microservices](#services), and [libraries](#libraries). 
 
+## Getting Started
+Check out the resources below to get started as a Rokwire developer!
+	
+### Languages/Tools
+Below are the tutorials for the languages and tools that you will need to set up your local development environment.
+
+* Front-end:
+  * Getting Started with Flutter: https://docs.flutter.dev/get-started/install
+* Back-end:
+  * Tour of Go: https://go.dev/tour/welcome/1
+  * Getting started with MongoDB: https://www.mongodb.com/docs/manual/tutorial/getting-started/
+  * OpenAPI 3 Spec: https://swagger.io/specification/
+	
+### Workflows/Conventions
+TO understand the process of contributing, check out the following documentation.
+* [CONTRIBUTING](https://github.com/rokwire/core-building-block/blob/develop/CONTRIBUTING.md)
+* [CONVENTIONS](https://github.com/rokwire/core-building-block/blob/develop/CONVENTIONS.md)
+* [CODE_OF_CONDUCT](https://github.com/rokwire/core-building-block/blob/develop/CODE_OF_CONDUCT.md)
+* [detect-secrets](https://github.com/rokwire/core-building-block#secret-detection)
+
 ## Applications
 The applications built on the Rokwire platform are primarily mobile apps used by the University community. They are built using [Flutter](https://flutter.dev/), a cross-platform development tool. 
 
@@ -44,4 +64,8 @@ Visit the links below to learn more about each of the service libraries:
 * [Core Auth Library](https://github.com/rokwire/core-auth-library-go) - Library for request authorization using the [Core Building Block](https://github.com/rokwire/core-building-block/wiki) services
 * [Logging Library](https://github.com/rokwire/logging-library-go) - Library for standard logging and error handling
 
+### Templates
+The following template repositories available to help quickly create a new application.
 
+* Mobile Client: https://github.com/rokwire/app-template-flutter
+* Building Block: https://github.com/rokwire/building-block-template-go
