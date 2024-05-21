@@ -24,9 +24,7 @@ T0 understand the process of contributing to Rokwire, check out the following do
 ## Applications
 The applications built on the Rokwire platform are primarily mobile apps used by the University community. They are built using [Flutter](https://flutter.dev/), a cross-platform development tool. 
 
-Visit the links below to learn more about each of the applications:
-* [Illinois App](https://github.com/rokwire/illinois-app/wiki) - The official mobile app of the University of Illinois at Urbana-Champaign, providing University community members with access to all the features and information they need to navigate campus
-* [Safer Illinois](https://github.com/rokwire/safer-illinois-app) - The official COVID-19 management app of the University of Illinois at Urbana-Champaign, providing tools and resources to help keep the campus community healthy and safe
+[Illinois App](https://github.com/rokwire/illinois-app/wiki) - The official mobile app of the University of Illinois at Urbana-Champaign, providing University community members with access to all the features and information they need to navigate campus
 
 ## Services
 The Rokwire platform is composed of both internally maintained [Building Blocks](#building-blocks) and external, third-party services. 
